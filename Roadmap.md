@@ -5,5 +5,4 @@ June
 
 July
 - 3rd Party Developer On-Boarding
-- Enterprise Contracts
-- Consumer Apps
+- Kickstarter AwareCar
