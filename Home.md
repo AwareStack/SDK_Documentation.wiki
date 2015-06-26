@@ -5,4 +5,5 @@ Welcome to the SDK_Documentation wiki!
 Known Projects
 - [AwareCar](Project-AwareCar)
 - [VTAMayor](Project-VTAMayor)
-- (Jhenkar)
+- [StrideAware](Project-StrideAware)
+- [DealBaba](Project-DealBaba)
