@@ -1,1 +1,0 @@
-Lead Developer: Jhenkar Vidyashankar
